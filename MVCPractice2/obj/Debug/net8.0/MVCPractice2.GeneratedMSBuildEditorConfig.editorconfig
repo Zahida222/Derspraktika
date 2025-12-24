@@ -9,65 +9,69 @@ build_property.EnforceExtendedAnalyzerRules =
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = MVCPractice2
 build_property.RootNamespace = MVCPractice2
-build_property.ProjectDir = C:\Users\FakhriB\source\repos\MVCPractice2\MVCPractice2\
+build_property.ProjectDir = C:\Users\classtime\Desktop\FruitablesTask\MVCPractice2\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\FakhriB\source\repos\MVCPractice2\MVCPractice2
+build_property.MSBuildProjectDirectory = C:\Users\classtime\Desktop\FruitablesTask\MVCPractice2
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Home/Index.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/Components/Banner/Default.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/Banner/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcQmFubmVyXERlZmF1bHQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/Components/BestSaler/Default.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/BestSaler/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcQmVzdFNhbGVyXERlZmF1bHQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/Components/Fact/Default.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/Fact/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcRmFjdFxEZWZhdWx0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/Components/FeatureSection/Default.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/FeatureSection/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcRmVhdHVyZVNlY3Rpb25cRGVmYXVsdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/Components/Feature/Default.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/Feature/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcRmVhdHVyZVxEZWZhdWx0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/Components/Fruit/Default.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/Fruit/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcRnJ1aXRcRGVmYXVsdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/Components/Hero/Default.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/Header/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcSGVhZGVyXERlZmF1bHQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/Hero/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcSGVyb1xEZWZhdWx0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/Components/Tastimonial/Default.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/Tastimonial/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcVGFzdGltb25pYWxcRGVmYXVsdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/Components/Vesitable/Default.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/Components/Vesitable/Default.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcVmVzaXRhYmxlXERlZmF1bHQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/_ViewImports.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/_ViewStart.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/FakhriB/source/repos/MVCPractice2/MVCPractice2/Views/Shared/_Layout.cshtml]
+[C:/Users/classtime/Desktop/FruitablesTask/MVCPractice2/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-e2ibt49yll

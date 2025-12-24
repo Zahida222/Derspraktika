@@ -1,10 +1,122 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\FakhriB\\source\\repos\\MVCPractice2\\",
+  "WorkspaceRootPath": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\fakhrib\\source\\repos\\mvcpractice2\\mvcpractice2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\views\\shared\\components\\header\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\views\\shared\\components\\hero\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\views\\shared\\components\\hero\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\viewcomponents\\headerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\viewcomponents\\headerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\services\\layoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\services\\layoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\services\\sliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\services\\sliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\services\\interfaces\\ilayoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\services\\interfaces\\ilayoutservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Migrations\\20251224141329_CreatedSettingTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCPractice2\\Migrations\\20251224141329_CreatedSettingTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\models\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\models\\setting.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\viewcomponents\\heroviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\viewcomponents\\heroviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\viewmodels\\slider\\sliderinfouivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\viewmodels\\slider\\sliderinfouivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\services\\sliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\services\\interfaces\\isliderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\services\\interfaces\\isliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\services\\interfaces\\isliderinfoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\viewmodels\\slider\\slideruivm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Migrations\\20251224114234_CreatedSliderAndSliderInfoTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MVCPractice2\\Migrations\\20251224114234_CreatedSliderAndSliderInfoTables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\models\\sliderinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\models\\sliderinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\models\\slider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\models\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\views\\shared\\components\\banner\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\views\\shared\\components\\banner\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\viewcomponents\\bannerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\viewcomponents\\bannerviewcomponent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|c:\\users\\classtime\\desktop\\fruitablestask\\mvcpractice2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ECA4BB3A-190B-4A9D-A2AF-20585FF52F32}|MVCPractice2\\MVCPractice2.csproj|solutionrelative:mvcpractice2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,23 +126,383 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
-            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "RelativeDocumentMoniker": "MVCPractice2\\Views\\Shared\\Components\\Header\\Default.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Shared\\Components\\Header\\Default.cshtml*",
+              "RelativeToolTip": "MVCPractice2\\Views\\Shared\\Components\\Header\\Default.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T14:32:02.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HeaderViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewComponents\\HeaderViewComponent.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\ViewComponents\\HeaderViewComponent.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewComponents\\HeaderViewComponent.cs",
+              "RelativeToolTip": "MVCPractice2\\ViewComponents\\HeaderViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:25:57.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LayoutService.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\LayoutService.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Services\\LayoutService.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\LayoutService.cs",
+              "RelativeToolTip": "MVCPractice2\\Services\\LayoutService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:17:30.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ILayoutService.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\Interfaces\\ILayoutService.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Services\\Interfaces\\ILayoutService.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\Interfaces\\ILayoutService.cs",
+              "RelativeToolTip": "MVCPractice2\\Services\\Interfaces\\ILayoutService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:17:00.827Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251224141329_CreatedSettingTable.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Migrations\\20251224141329_CreatedSettingTable.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Migrations\\20251224141329_CreatedSettingTable.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Migrations\\20251224141329_CreatedSettingTable.cs",
+              "RelativeToolTip": "MVCPractice2\\Migrations\\20251224141329_CreatedSettingTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:13:29.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Setting.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Models\\Setting.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Models\\Setting.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Models\\Setting.cs",
+              "RelativeToolTip": "MVCPractice2\\Models\\Setting.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T14:07:17.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "MVCPractice2\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "MVCPractice2\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T13:29:37.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVCPractice2\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MVCPractice2\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T13:29:35.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Shared\\Components\\Hero\\Default.cshtml",
+              "RelativeDocumentMoniker": "MVCPractice2\\Views\\Shared\\Components\\Hero\\Default.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Shared\\Components\\Hero\\Default.cshtml",
+              "RelativeToolTip": "MVCPractice2\\Views\\Shared\\Components\\Hero\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T12:40:15.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Program.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Program.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Program.cs",
+              "RelativeToolTip": "MVCPractice2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T10:50:59.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HeroViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewComponents\\HeroViewComponent.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\ViewComponents\\HeroViewComponent.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewComponents\\HeroViewComponent.cs",
+              "RelativeToolTip": "MVCPractice2\\ViewComponents\\HeroViewComponent.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwBsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T12:18:18.268Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SliderInfoService.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\SliderInfoService.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Services\\SliderInfoService.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\SliderInfoService.cs",
+              "RelativeToolTip": "MVCPractice2\\Services\\SliderInfoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:52:17.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "MVCPractice2\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "MVCPractice2\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T13:29:36.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "SliderInfoUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewModels\\Slider\\SliderInfoUIVM.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\ViewModels\\Slider\\SliderInfoUIVM.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewModels\\Slider\\SliderInfoUIVM.cs",
+              "RelativeToolTip": "MVCPractice2\\ViewModels\\Slider\\SliderInfoUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:55:18.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SliderService.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\SliderService.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Services\\SliderService.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\SliderService.cs",
+              "RelativeToolTip": "MVCPractice2\\Services\\SliderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:51:31.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "MVCPractice2\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T10:18:43.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ISliderInfoService.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\Interfaces\\ISliderInfoService.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Services\\Interfaces\\ISliderInfoService.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\Interfaces\\ISliderInfoService.cs",
+              "RelativeToolTip": "MVCPractice2\\Services\\Interfaces\\ISliderInfoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:51:56.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "SliderUIVM.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewModels\\Slider\\SliderUIVM.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\ViewModels\\Slider\\SliderUIVM.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewModels\\Slider\\SliderUIVM.cs",
+              "RelativeToolTip": "MVCPractice2\\ViewModels\\Slider\\SliderUIVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:55:36.888Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ISliderService.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\Interfaces\\ISliderService.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Services\\Interfaces\\ISliderService.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Services\\Interfaces\\ISliderService.cs",
+              "RelativeToolTip": "MVCPractice2\\Services\\Interfaces\\ISliderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:51:12.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20251224114234_CreatedSliderAndSliderInfoTables.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Migrations\\20251224114234_CreatedSliderAndSliderInfoTables.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Migrations\\20251224114234_CreatedSliderAndSliderInfoTables.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Migrations\\20251224114234_CreatedSliderAndSliderInfoTables.cs",
+              "RelativeToolTip": "MVCPractice2\\Migrations\\20251224114234_CreatedSliderAndSliderInfoTables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:42:34.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "SliderInfo.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Models\\SliderInfo.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Models\\SliderInfo.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Models\\SliderInfo.cs",
+              "RelativeToolTip": "MVCPractice2\\Models\\SliderInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:37:28.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Slider.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Models\\Slider.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Models\\Slider.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Models\\Slider.cs",
+              "RelativeToolTip": "MVCPractice2\\Models\\Slider.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:36:10.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Models\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Models\\BaseEntity.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Models\\BaseEntity.cs",
+              "RelativeToolTip": "MVCPractice2\\Models\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T11:34:08.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Shared\\Components\\Banner\\Default.cshtml",
+              "RelativeDocumentMoniker": "MVCPractice2\\Views\\Shared\\Components\\Banner\\Default.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Shared\\Components\\Banner\\Default.cshtml",
+              "RelativeToolTip": "MVCPractice2\\Views\\Shared\\Components\\Banner\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-24T11:04:04.794Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\appsettings.json",
+              "RelativeDocumentMoniker": "MVCPractice2\\appsettings.json",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\appsettings.json",
+              "RelativeToolTip": "MVCPractice2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T10:43:03.381Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MVCPractice2\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\appsettings.Development.json",
+              "RelativeToolTip": "MVCPractice2\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-24T10:43:00.084Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "BannerViewComponent.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewComponents\\BannerViewComponent.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\ViewComponents\\BannerViewComponent.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\ViewComponents\\BannerViewComponent.cs",
+              "RelativeToolTip": "MVCPractice2\\ViewComponents\\BannerViewComponent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T10:18:35.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MVCPractice2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MVCPractice2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-24T10:17:43.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
               "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\FakhriB\\source\\repos\\MVCPractice2\\MVCPractice2\\Views\\Home\\Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Home\\Index.cshtml",
               "RelativeDocumentMoniker": "MVCPractice2\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\Users\\FakhriB\\source\\repos\\MVCPractice2\\MVCPractice2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\classtime\\Desktop\\FruitablesTask\\MVCPractice2\\Views\\Home\\Index.cshtml",
               "RelativeToolTip": "MVCPractice2\\Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",

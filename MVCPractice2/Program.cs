@@ -1,7 +1,19 @@
+using Microsoft.EntityFrameworkCore;
+using MVCPractice2.Data;
+using MVCPractice2.Services;
+using MVCPractice2.Services.Interfaces;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
 builder.Services.AddControllersWithViews();
+
+builder.Services.AddDbContext<AppDbContext>(options =>
+ options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+builder.Services.AddScoped<ISliderInfoService, SliderInfoService>();
+builder.Services.AddScoped<ISliderService, SliderService>();
+builder.Services.AddScoped<ILayoutService, LayoutService>();
+
 
 var app = builder.Build();
 
